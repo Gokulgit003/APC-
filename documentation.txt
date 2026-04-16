@@ -1,0 +1,26 @@
+Name: GOKULAKRISHNAN G S
+Date of Submission: 08/03/2026
+Project Title: APC (Arbitrary Precision Calculator)
+Description: The Arbitrary Precision Calculator (APC) is a C-based application designed to perform 
+             arithmetic operations on very large integers that exceed the storage capacity of standard C 
+             data types such as int, long, or long long. To implement addition, subtraction, 
+             multiplication, and division for extremely large integers using dynamic memory allocation 
+             and linked list data structures. Instead of using built-in numeric types, the calculator 
+             represents each digit of a number as a node in a doubly linked list, enabling  operations on 
+             numbers of unlimited length.
+Sample Input: ./a.out 10 + 10
+Sample Output: 
+             Operand 1: 10
+             Operation: +
+             Operand 2: 10
+             Result   : 20
+
+Sample Input: ./a.out 40 ++ 10
+Sample Output: Error: Invalid Operator
+
+Sample Input: ./a.out 
+Sample Output: Error: Invalid Arguments
+               Usage: ./a.out <operand1> <operator> <operator2>
+
+Sample Input: ./a.out 20 * 6
+Sample Output: Error: Unsupported Operator
